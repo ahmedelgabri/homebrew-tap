@@ -5,23 +5,23 @@ class Ccpeek < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.3.2/ccpeek-2.3.2-darwin-arm64.tar.gz"
-      sha256 "bc6a8f6851d65f3dae3fbd73c471b62188ee5ebcf8d6b1d5dc4fdbf114cd43f2"
+      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.4.0/ccpeek-2.4.0-darwin-arm64.tar.gz"
+      sha256 "bffd09e1e47d0f8564bc4bbe5bed5181dfec3fdcbf71c7e2fa58766c82f91031"
     end
     on_intel do
-      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.3.2/ccpeek-2.3.2-darwin-amd64.tar.gz"
-      sha256 "e198f3f285b6f0ac7ce00221e9ad00738907bb1aefa030d68d8e4c2e03fffa5d"
+      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.4.0/ccpeek-2.4.0-darwin-amd64.tar.gz"
+      sha256 "27853c4e291c466695eeff8c316c56c33bca599c71fc15e3d09e2d19f4b7df2c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.3.2/ccpeek-2.3.2-linux-arm64.tar.gz"
-      sha256 "ab27484c581f8c2c0763bf5ec1586538f0e8591180dd6edf622619232879e677"
+      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.4.0/ccpeek-2.4.0-linux-arm64.tar.gz"
+      sha256 "650d0e47c18d63677991554dfffbf8fedbc026b3dc7c1afa2fc25cc59fdcb334"
     end
     on_intel do
-      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.3.2/ccpeek-2.3.2-linux-amd64.tar.gz"
-      sha256 "4e406ab46893f16a10a766c29a4728dc838f0130d3b93075ad1fd149cd1638d1"
+      url "https://github.com/ahmedelgabri/ccpeek/releases/download/v2.4.0/ccpeek-2.4.0-linux-amd64.tar.gz"
+      sha256 "83036162b83dfe4c37e392540692b1e0b4e1b5dc81407da829974675bd7659c4"
     end
   end
 
