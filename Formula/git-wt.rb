@@ -5,25 +5,25 @@ class GitWt < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.0/git-wt-3.1.0-darwin-amd64.tar.gz"
-      sha256 "6ac69441cc743eeca6711e8eda4646d5f07bb350310c6da24de835b939092697"
+      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.1/git-wt-3.1.1-darwin-amd64.tar.gz"
+      sha256 "fb9bfb547e3af57645f28d12eea87ea62baec8afea1860e295abace121dcf658"
     end
 
     on_arm do
-      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.0/git-wt-3.1.0-darwin-arm64.tar.gz"
-      sha256 "c9de1d1ec3545edc9860334f0574e38070ef0e0c98c3edd735e3c5fdc0a2f245"
+      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.1/git-wt-3.1.1-darwin-arm64.tar.gz"
+      sha256 "cb8abc286c651235e2d47efedac294c2230edceb082cdf0b4a024e60edcd27b1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.0/git-wt-3.1.0-linux-amd64.tar.gz"
-      sha256 "71ab899c95d243254a4c762d2c778e8ef0daada2ef4531263e79b4ad00068188"
+      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.1/git-wt-3.1.1-linux-amd64.tar.gz"
+      sha256 "40686d5db8fe76ad400a4901510db2fbac65dbca01b9ca767c361d510fdd6dfb"
     end
 
     on_arm do
-      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.0/git-wt-3.1.0-linux-arm64.tar.gz"
-      sha256 "ccfc937f9d913ab72db49af1bc438cbf20ad9f0979ba787be5e762de91b74536"
+      url "https://github.com/ahmedelgabri/git-wt/releases/download/v3.1.1/git-wt-3.1.1-linux-arm64.tar.gz"
+      sha256 "3162422b274baa0e0d4446d7d5b5347c4a45f814c2f59243ff8684e26f1a3f60"
     end
   end
 
