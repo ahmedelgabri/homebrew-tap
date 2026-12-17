@@ -1,14 +1,14 @@
 cask "mycal" do
-  version "0.3.0-611.gd670fd0"
-  sha256 "2865d03db4fc42d313c7ac0c2c0c75ac68b45ef9ba59ac23c649310ef6785a60"
+  version "0.3.0-691.g3853dfa"
+  sha256 "8aec71255411837a1d41567daa449a9a289a2dbeb2e0401ee48d725e94b2593f"
 
-  url "https://api.github.com/repos/ahmedelgabri/MyCal/releases/assets/879884963",
+  url "https://api.github.com/repos/ahmedelgabri/MyCal/releases/assets/897919816",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
       ]
   name "MyCal"
-  desc "Calendar for several Google accounts and the calendars on this Mac"
+  desc "Calendar for Google and iCloud accounts"
   homepage "https://github.com/ahmedelgabri/MyCal"
 
   depends_on arch: :arm64
