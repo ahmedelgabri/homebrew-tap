@@ -1,8 +1,8 @@
 cask "mycal" do
-  version "0.3.0-694.g60a36bb"
-  sha256 "a8430941d8d226f4319e8f09bb6e18aa77cbe677b9ef4bd5b96c36c5addafd4b"
+  version "0.3.0-700.g75c5683"
+  sha256 "047ce88d3765c19b120a88d814b0ec94d0d46063a9909d5bfd2c3efb447d3b57"
 
-  url "https://api.github.com/repos/ahmedelgabri/MyCal/releases/assets/903220726",
+  url "https://api.github.com/repos/ahmedelgabri/MyCal/releases/assets/905986523",
       header: [
         "Accept: application/octet-stream",
         "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
