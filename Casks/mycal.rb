@@ -1,16 +1,13 @@
 cask "mycal" do
-  version "0.3.0-703.g071ea60"
-  sha256 "d7687b17bead49eadb9b3fb7f931cd2f3c4f6e840d2a5e9e069dc43ead1318f3"
+  version "0.4.0"
+  sha256 "6341ddaedc6305b463ec91ffd9f6ba5f1783d0b383225f32e9ff42aaed232c86"
 
-  url "https://api.github.com/repos/ahmedelgabri/MyCal/releases/assets/907865813",
-      header: [
-        "Accept: application/octet-stream",
-        "Authorization: Bearer #{ENV.fetch("HOMEBREW_GITHUB_API_TOKEN", "")}",
-      ]
+  url "https://github.com/ahmedelgabri/MyCal/releases/download/v0.4.0/MyCal-0.4.0-arm64.dmg"
   name "MyCal"
   desc "Calendar for Google and iCloud accounts"
   homepage "https://github.com/ahmedelgabri/MyCal"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
@@ -22,10 +19,4 @@ cask "mycal" do
     "~/Library/Preferences/com.ahmedelgabri.mycal.plist",
     "~/Library/Saved Application State/com.ahmedelgabri.mycal.savedState",
   ]
-
-  caveats <<~EOS
-    MyCal's repository is private. To install or upgrade it, give Homebrew a GitHub token
-    that can read ahmedelgabri/MyCal:
-      HOMEBREW_GITHUB_API_TOKEN="$(gh auth token)" brew upgrade --cask ahmedelgabri/tap/mycal
-  EOS
 end
