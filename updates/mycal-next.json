@@ -1,0 +1,9 @@
+{
+  "version": "0.6.0-next.1",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-next.1/MyCal-Next-0.6.0-next.1-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNHo4N0Y1cDRTQXhLQzdpRGw0NWV0RHF6aUpnWmozYkZ6ZVhUaG9GMXdMTEJNVTJOYkJINERHWXJhWFVqOXg5Z1A2RlMwU2VKS3RxbEcwYU1KUGNYSVIxWXB3UGRQMGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjkxMTE4CWZpbGU6TXlDYWwgTmV4dC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAtbmV4dC4xCnpWWUR6djc1d2FrYVU5cmduUHhJRFpXcFVPanVyaFYyb3hEWWtKS0xGNTJmaHhqbTU1RWt5QmlvVWFrbVJ2V1AvdGdMcytqNGxXY2htUnRaSUYvZEFBPT0K"
+    }
+  }
+}
