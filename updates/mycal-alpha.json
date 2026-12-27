@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0-alpha.4",
+  "version": "0.6.0-alpha.5",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-alpha.4/MyCal-Alpha-0.6.0-alpha.4-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNHo4N0Y1cDRTQXhPYmFWRW1JRGJrSmVKWW9WRVhlWkRXMllKMjJhcXdKU0V6bmk5dVdiOFZza3J6aGdoaWZvRHhNaWJYSjB1OENEbkVFeTI4UkozNWVYMmYwRzBRTUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg5MjMxCWZpbGU6TXlDYWwtQWxwaGEtMC42LjAtYWxwaGEuNC1hcm02NC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAtYWxwaGEuNApZNThWbGpxZUdRMUoyT0hMSVRVZS9rcmdaQTNBWmU0ZDRSdndVVVNPdVFxd3JxZUVBaWdDY29HY0Y2QmdGeGFySlVKMFFNTTdtQVZUMzkrUURzSWZEUT09Cg=="
+      "url": "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-alpha.5/MyCal-Alpha-0.6.0-alpha.5-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNHo4N0Y1cDRTQTloNGpPa05zQ1llV0lzS2I5dUdKVVRxNzk0ckdLbE52bnd5RzJVTU55aUl6OTlRZFJIWGlST0NMaE9kcDF5NEo5MkV4SXl4L2t6aEZjUVVCYUkreHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE0NjYxCWZpbGU6TXlDYWwtQWxwaGEtMC42LjAtYWxwaGEuNS1hcm02NC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAtYWxwaGEuNQp1bkI5ZC9CaDdhbGE3YlFZWkw0c3RZYWdHYVJnRDE4TE9iQzV3YWdtUkVQVFk5Q0lsS3hjeXI2K2ZsaW1OVDVNRXBBSjBDSWNjN09YdVprVEx2dHhDdz09Cg=="
     }
   }
 }
