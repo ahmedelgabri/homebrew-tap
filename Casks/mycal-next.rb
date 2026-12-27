@@ -1,8 +1,8 @@
 cask "mycal-next" do
-  version "0.6.0-next.3"
-  sha256 "bf1812f7e7b5313e0ccb8ce6e41d83e1d3e4ce42957c1994a5f8aaa8852be6dc"
+  version "0.6.0-next.4"
+  sha256 "246bd07a8ad52e1b3f39cf8b67dc2fdbd0730d07b1c80d283ab3f4cd0d0fa669"
 
-  url "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-next.3/MyCal-Next-0.6.0-next.3-arm64.dmg"
+  url "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-next.4/MyCal-Next-0.6.0-next.4-arm64.dmg"
   name "MyCal Next"
   desc "Calendar for Google and iCloud accounts"
   homepage "https://github.com/ahmedelgabri/MyCal"
