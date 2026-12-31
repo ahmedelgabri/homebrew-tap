@@ -1,8 +1,8 @@
 cask "mycal" do
-  version "1.2.0"
-  sha256 "a754c212588b976e4c872332ba4e5eb806c6db2fc53f9f48e045b646f5781ca2"
+  version "2.0.0"
+  sha256 "7b3cedda67adb105e41dcc522242d04906b2a6cf66e559e2d2e7017cb025305c"
 
-  url "https://github.com/ahmedelgabri/MyCal/releases/download/v1.2.0/MyCal-1.2.0-arm64.dmg"
+  url "https://github.com/ahmedelgabri/MyCal/releases/download/v2.0.0/MyCal-2.0.0-arm64.dmg"
   name "MyCal"
   desc "Calendar for Google and iCloud accounts"
   homepage "https://github.com/ahmedelgabri/MyCal"
