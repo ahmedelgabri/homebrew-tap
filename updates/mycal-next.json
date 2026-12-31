@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0-next.11",
+  "version": "0.6.0-next.12",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-next.11/MyCal-Next-0.6.0-next.11-arm64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNHo4N0Y1cDRTQTRzNHo5OENpWWNzWHpqa0MxYjMvNXBEQy9vNzlwdmtZZ1N0djM4VVVGVVZrb1lvVnArb3VrVGZpcTFySHdpZU5KMTloL0FrUVpvYXl1MytXb3FVUGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5OTMxCWZpbGU6TXlDYWwgTmV4dC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAtbmV4dC4xMQoxU1NFaVJaSW4vN0tyc1BsRmVLR2t1VUhoQUFnS1V2M1o5bFlGb3R1UU9LN2JDcHZZQWs5NmZLK1cwNjAyOXdwa25TOFdLNGpkUElZdXQxYTRDSXFDQT09Cg=="
+      "url": "https://github.com/ahmedelgabri/MyCal/releases/download/v0.6.0-next.12/MyCal-Next-0.6.0-next.12-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNHo4N0Y1cDRTQTlmc2E3eVFyVm5tY3krMlpydWM1WEJGSDZ3a242SkxMWVJ2TnlzcmJIYUpxYU1OYk1SeTJLVUI3emd6MjV3STlnM2o1VHB4dTk3dEdqR3dtVlREbmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzUyMzQ4CWZpbGU6TXlDYWwgTmV4dC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAtbmV4dC4xMgordDZNdjh6K09LSXNyMG9ORG9La2JZWVNxOE9sb0ROMVoyNldWUWNoU0dMZlBIdWFaLzhjMEp3Q29VZFRiTFVtdU82bnR6NEdoMFVXNTBjMTIzZ1hEdz09Cg=="
     }
   }
 }
